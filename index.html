@@ -1,31 +1,51 @@
-<!DOCTYPE html>
-<html lang="pt-br">
 
-<!-- Metadados do documento HTML -->
+<!DOCTYPE html <html lang="pt-br">
+
 <head>
-    <!-- Caracteres reconhecios universalmente -->
-    <meta charset="UTF-8">
-    <!-- Responsividade -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Carrega as folhas de estilo principais -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="css/style.css">
-    <!-- Folhas de stilo internas ou anexadas -->
-    <style>
-        body {
-            background-color: bisque;
-        }
-    </style>
-    <!-- Título desta página. Aparece na guia do navegador -->
-    <title>Document</title>
+
+    <!-- Importa o componente CSS do Bootstrap da CDN (Content Delivery Network) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css">
+
+    <!-- Importa os ícones do Bootstrap da CDN -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.1/font/bootstrap-icons.min.css">
+
+    <title>FrontEXP</title>
 </head>
 
-<!-- Parte visível da página → viewport -->
 <body>
+    <!-- div#wrap "abraça" todo o conteúdo para aplicar efeitos -->
+    <div id="wrap">
+        <!-- Cabeçalho da página -->
+        <header>
+            <!-- Nome / Logotipo do site -->
+            <h1>Front<i class="fa-solid fa-flask"></i>EXP</h1>
 
-    <h1>Bem-vindo ao meu site!</h1>
-<p>Este é um parágrafo de introdução.</p>
-<button>Saiba mais</button>
-    <img src="img/gramado.png" alt="e  um cachorro e um gato">
-    <p></p>
+            <!-- Menu de navegação principal -->
+            <nav>
+                <a href="index.html">Início</a>
+                <a href="contacts.html">Contatos</a>
+                <a href="about.html">Sobre</a>
+            </nav>
+        </header>
+
+        <!-- Conteúdo principal da página -->
+        <main>
+            <h2>Título desta Página</h2>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Expedita cum fuga quidem itaque error corrupti
+                sequi velit, voluptatem vero molestiae veritatis eos ad ex maxime iste illum atque repellat sint.</p>
+        </main>
+
+        <!-- Rodapé da página -->
+        <footer>&copy; 2025 Joca da Silva</footer>
+    </div>
+
+    <!-- Importa o componente JavaScript do Bootstrap da CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+
 </body>
+
 </html>
